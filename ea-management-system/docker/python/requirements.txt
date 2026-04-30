@@ -1,0 +1,9 @@
+psycopg2-binary==2.9.9
+faker==24.11.0
+pandas==2.2.2
+pyarrow==16.0.0
+duckdb==0.10.3
+sqlalchemy==2.0.30
+streamlit==1.35.0
+plotly==5.22.0
+python-dotenv==1.0.1

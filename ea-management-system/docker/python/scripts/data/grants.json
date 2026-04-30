@@ -1,0 +1,73 @@
+[
+  {
+    "project_id": 1,
+    "amount": 393.95,
+    "cause_area_id": 2
+  },
+  {
+    "project_id": 2,
+    "amount": 879.29,
+    "cause_area_id": 3
+  },
+  {
+    "project_id": 3,
+    "amount": 883.48,
+    "cause_area_id": 3
+  },
+  {
+    "project_id": 4,
+    "amount": 1489.4,
+    "cause_area_id": 1
+  },
+  {
+    "project_id": 5,
+    "amount": 478.08,
+    "cause_area_id": 4
+  },
+  {
+    "project_id": 6,
+    "amount": 1468.02,
+    "cause_area_id": 3
+  },
+  {
+    "project_id": 7,
+    "amount": 1004.43,
+    "cause_area_id": 5
+  },
+  {
+    "project_id": 8,
+    "amount": 448.0,
+    "cause_area_id": 1
+  },
+  {
+    "project_id": 9,
+    "amount": 870.6,
+    "cause_area_id": 3
+  },
+  {
+    "project_id": 10,
+    "amount": 1044.41,
+    "cause_area_id": 3
+  },
+  {
+    "project_id": 11,
+    "amount": 415.14,
+    "cause_area_id": 4
+  },
+  {
+    "project_id": 12,
+    "amount": 53.69,
+    "cause_area_id": 3
+  },
+  {
+    "project_id": 13,
+    "amount": 63.04,
+    "cause_area_id": 3
+  },
+  {
+    "project_id": 15,
+    "amount": 1008.47,
+    "cause_area_id": 4,
+    "_demo_rollback": true
+  }
+]

@@ -1,0 +1,5 @@
+analytics/parquet/
+docker/python/scripts/data/
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "title": "Synergize Dynamic Metrics Workshop",
+    "event_type": "Workshop",
+    "event_date": "2024-10-28",
+    "max_capacity": 50,
+    "organizer_id": 43
+  },
+  {
+    "id": 2,
+    "title": "Deliver Global Partnerships Workshop",
+    "event_type": "Workshop",
+    "event_date": "2023-11-09",
+    "max_capacity": 50,
+    "organizer_id": 31
+  },
+  {
+    "id": 3,
+    "title": "Empower Next-Generation Supply-Chains Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2024-04-16",
+    "max_capacity": 20,
+    "organizer_id": 63
+  },
+  {
+    "id": 4,
+    "title": "Re-Contextualize Real-Time Synergies Workshop",
+    "event_type": "Workshop",
+    "event_date": "2023-12-05",
+    "max_capacity": 50,
+    "organizer_id": 17
+  },
+  {
+    "id": 5,
+    "title": "Envisioneer Seamless Applications Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2023-02-04",
+    "max_capacity": 20,
+    "organizer_id": 101
+  },
+  {
+    "id": 6,
+    "title": "Benchmark Holistic Eyeballs Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2024-09-04",
+    "max_capacity": 20,
+    "organizer_id": 53
+  },
+  {
+    "id": 7,
+    "title": "Grow Compelling Convergence Workshop",
+    "event_type": "Workshop",
+    "event_date": "2022-09-05",
+    "max_capacity": 50,
+    "organizer_id": 13
+  },
+  {
+    "id": 8,
+    "title": "Facilitate Enterprise Bandwidth Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2023-05-29",
+    "max_capacity": 20,
+    "organizer_id": 55
+  },
+  {
+    "id": 9,
+    "title": "Re-Contextualize World-Class Solutions Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2023-09-22",
+    "max_capacity": 20,
+    "organizer_id": 111
+  },
+  {
+    "id": 10,
+    "title": "Scale Web-Enabled Networks Workshop",
+    "event_type": "Workshop",
+    "event_date": "2024-04-20",
+    "max_capacity": 50,
+    "organizer_id": 84
+  },
+  {
+    "id": 11,
+    "title": "Synergize Bleeding-Edge E-Markets Workshop",
+    "event_type": "Workshop",
+    "event_date": "2022-08-02",
+    "max_capacity": 50,
+    "organizer_id": 52
+  },
+  {
+    "id": 12,
+    "title": "Integrate Turn-Key Info-Mediaries Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2024-08-28",
+    "max_capacity": 20,
+    "organizer_id": 111
+  },
+  {
+    "id": 13,
+    "title": "Unleash Enterprise Architectures Workshop",
+    "event_type": "Workshop",
+    "event_date": "2023-02-10",
+    "max_capacity": 50,
+    "organizer_id": 25
+  },
+  {
+    "id": 14,
+    "title": "Repurpose B2C Models Workshop",
+    "event_type": "Workshop",
+    "event_date": "2023-12-02",
+    "max_capacity": 50,
+    "organizer_id": 58
+  },
+  {
+    "id": 15,
+    "title": "Integrate End-To-End Mindshare Workshop",
+    "event_type": "Workshop",
+    "event_date": "2023-08-07",
+    "max_capacity": 50,
+    "organizer_id": 24
+  },
+  {
+    "id": 16,
+    "title": "Benchmark Open-Source Platforms Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2023-09-17",
+    "max_capacity": 20,
+    "organizer_id": 32
+  },
+  {
+    "id": 17,
+    "title": "Cultivate Visionary Platforms Workshop",
+    "event_type": "Workshop",
+    "event_date": "2023-08-28",
+    "max_capacity": 50,
+    "organizer_id": 104
+  },
+  {
+    "id": 18,
+    "title": "Mesh Ubiquitous Synergies Workshop",
+    "event_type": "Workshop",
+    "event_date": "2022-07-22",
+    "max_capacity": 50,
+    "organizer_id": 84
+  },
+  {
+    "id": 19,
+    "title": "Drive B2B E-Markets Workshop",
+    "event_type": "Workshop",
+    "event_date": "2022-09-04",
+    "max_capacity": 50,
+    "organizer_id": 119
+  },
+  {
+    "id": 20,
+    "title": "Cultivate B2C Partnerships Workshop",
+    "event_type": "Workshop",
+    "event_date": "2022-11-18",
+    "max_capacity": 50,
+    "organizer_id": 53
+  },
+  {
+    "id": 21,
+    "title": "Syndicate Back-End Supply-Chains Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2023-10-06",
+    "max_capacity": 20,
+    "organizer_id": 28
+  },
+  {
+    "id": 22,
+    "title": "Re-Intermediate Impactful Experiences Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2024-12-11",
+    "max_capacity": 20,
+    "organizer_id": 8
+  },
+  {
+    "id": 23,
+    "title": "Evolve Open-Source Methodologies Workshop",
+    "event_type": "Workshop",
+    "event_date": "2023-06-24",
+    "max_capacity": 50,
+    "organizer_id": 1
+  },
+  {
+    "id": 24,
+    "title": "Iterate Enterprise Vortals Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2023-02-27",
+    "max_capacity": 20,
+    "organizer_id": 119
+  },
+  {
+    "id": 25,
+    "title": "Whiteboard Holistic Users Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2023-03-20",
+    "max_capacity": 20,
+    "organizer_id": 55
+  },
+  {
+    "id": 26,
+    "title": "Integrate Innovative Action-Items Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2022-11-06",
+    "max_capacity": 20,
+    "organizer_id": 25
+  },
+  {
+    "id": 27,
+    "title": "Whiteboard Front-End E-Services Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2023-01-09",
+    "max_capacity": 20,
+    "organizer_id": 8
+  },
+  {
+    "id": 28,
+    "title": "Extend E-Business E-Commerce Workshop",
+    "event_type": "Workshop",
+    "event_date": "2024-07-05",
+    "max_capacity": 50,
+    "organizer_id": 41
+  },
+  {
+    "id": 29,
+    "title": "Transform Mission-Critical Systems Workshop",
+    "event_type": "Workshop",
+    "event_date": "2022-07-22",
+    "max_capacity": 50,
+    "organizer_id": 75
+  },
+  {
+    "id": 30,
+    "title": "Leverage Seamless Web-Readiness Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2023-10-28",
+    "max_capacity": 20,
+    "organizer_id": 118
+  },
+  {
+    "id": 31,
+    "title": "Integrate World-Class Markets Workshop",
+    "event_type": "Workshop",
+    "event_date": "2022-07-29",
+    "max_capacity": 50,
+    "organizer_id": 66
+  },
+  {
+    "id": 32,
+    "title": "Envisioneer Synergistic Relationships Workshop",
+    "event_type": "Workshop",
+    "event_date": "2024-10-19",
+    "max_capacity": 50,
+    "organizer_id": 24
+  },
+  {
+    "id": 33,
+    "title": "Brand B2B Action-Items Workshop",
+    "event_type": "Workshop",
+    "event_date": "2024-01-31",
+    "max_capacity": 50,
+    "organizer_id": 9
+  },
+  {
+    "id": 34,
+    "title": "Mesh Transparent Networks Workshop",
+    "event_type": "Workshop",
+    "event_date": "2023-07-19",
+    "max_capacity": 50,
+    "organizer_id": 16
+  },
+  {
+    "id": 35,
+    "title": "Innovate Viral Communities Workshop",
+    "event_type": "Workshop",
+    "event_date": "2024-01-14",
+    "max_capacity": 50,
+    "organizer_id": 77
+  },
+  {
+    "id": 36,
+    "title": "Reinvent Strategic E-Business Workshop",
+    "event_type": "Workshop",
+    "event_date": "2024-02-25",
+    "max_capacity": 50,
+    "organizer_id": 11
+  },
+  {
+    "id": 37,
+    "title": "Cultivate Enterprise E-Business Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2024-04-04",
+    "max_capacity": 20,
+    "organizer_id": 75
+  },
+  {
+    "id": 38,
+    "title": "Innovate Web-Enabled Models Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2023-02-23",
+    "max_capacity": 20,
+    "organizer_id": 27
+  },
+  {
+    "id": 39,
+    "title": "Redefine B2B E-Services Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2023-01-31",
+    "max_capacity": 20,
+    "organizer_id": 34
+  },
+  {
+    "id": 40,
+    "title": "Target Dot-Com Bandwidth Reading Group",
+    "event_type": "Reading Group",
+    "event_date": "2022-10-13",
+    "max_capacity": 20,
+    "organizer_id": 86
+  }
+]

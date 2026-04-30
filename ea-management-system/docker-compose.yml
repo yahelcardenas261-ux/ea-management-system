@@ -1,0 +1,95 @@
+version: "3.9"
+
+# =============================================================================
+# EA University Group Management System
+# Run with: docker-compose up --build
+# =============================================================================
+
+services:
+
+  # ── PostgreSQL ─────────────────────────────────────────────────────────────
+  postgres:
+    image: postgres:16-alpine
+    container_name: ea_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB:       ea_db
+      POSTGRES_USER:     ea_user
+      POSTGRES_PASSWORD: ea_password
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ea_user -d ea_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # ── Python Pipeline (generator + ingestion) ────────────────────────────────
+  pipeline:
+    build:
+      context: .
+      dockerfile: docker/python/Dockerfile
+    container_name: ea_pipeline
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DB_HOST:     postgres
+      DB_PORT:     "5432"
+      DB_NAME:     ea_db
+      DB_USER:     ea_user
+      DB_PASSWORD: ea_password
+    volumes:
+      - ./docker/python/scripts:/app/scripts
+      - parquet_data:/app/analytics/parquet
+    # Generate synthetic data, then ingest it
+    command: >
+      bash -c "
+        mkdir -p /app/scripts/data &&
+        python /app/scripts/generator.py &&
+        python /app/scripts/ingest.py
+      "
+
+  # ── DuckDB Analytics (exports Parquet) ────────────────────────────────────
+  analytics:
+    build:
+      context: .
+      dockerfile: docker/python/Dockerfile
+    container_name: ea_analytics
+    depends_on:
+      pipeline:
+        condition: service_completed_successfully
+    environment:
+      DB_HOST:     postgres
+      DB_PORT:     "5432"
+      DB_NAME:     ea_db
+      DB_USER:     ea_user
+      DB_PASSWORD: ea_password
+    volumes:
+      - ./analytics:/app/analytics
+      - parquet_data:/app/analytics/parquet
+    command: python /app/analytics/queries.py
+
+  # ── Streamlit Dashboard ────────────────────────────────────────────────────
+  dashboard:
+    build:
+      context: .
+      dockerfile: analytics/dashboard/Dockerfile
+    container_name: ea_dashboard
+    depends_on:
+      analytics:
+        condition: service_completed_successfully
+    ports:
+      - "8501:8501"
+    volumes:
+      - parquet_data:/app/analytics/parquet
+    environment:
+      PARQUET_DIR: /app/analytics/parquet
+    restart: unless-stopped
+
+volumes:
+  pg_data:
+  parquet_data:
